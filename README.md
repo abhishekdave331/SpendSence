@@ -1,5 +1,3 @@
-![SpendSence Banner](banner.png)
-
 # SpendSence: The AI-Powered "Silent Money Leak Killer" 💸
 
 [![Python Version](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/downloads/)
